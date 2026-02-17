@@ -1,0 +1,19 @@
+/* src/index.css */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: url("/assets/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+  background:rgb(104, 163, 225);
+}
+
+h1, h3 {
+  margin: 0;
+  font-weight: 600;
+}
+
+p {
+  margin: 0;
+  line-height: 1.5;
+}

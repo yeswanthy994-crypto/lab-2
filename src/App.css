@@ -1,0 +1,48 @@
+/* src/App.css */
+.app {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.95); /* clean white box */
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  border: 2px solid #007acc; /* accent border */
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.4rem;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.user-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.user-card {
+  background: linear-gradient(135deg, #23ffb9, #eeeeee);
+  border: 1px solid #000000;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.user-card h3 {
+  color: #007acc;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.user-card p {
+  font-size: 1rem;
+  color: #555;
+}
